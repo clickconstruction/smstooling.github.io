@@ -61,7 +61,18 @@
     letter-spacing: -.02em;
   }
   .lede { margin: 0 0 32px; color: var(--muted); font-size: 20px; max-width: 34em; }
-  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 56px; }
+  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 40px; }
+  .steps {
+    margin: 0 0 40px;
+    padding: 20px 22px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  .steps h2 { margin: 0 0 6px; font-size: 18px; }
+  .steps p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+  .steps ol { margin: 0; padding-left: 22px; font-size: 15px; }
+  .steps li + li { margin-top: 6px; }
   .button {
     display: inline-block;
     padding: 14px 26px;
@@ -107,10 +118,21 @@
   <p class="lede">A Messages client for macOS with local search, retained attachments, and in-chat media. It uses the Messages account already signed in on your Mac. No server, no separate login.</p>
 
   <div class="cta">
-    <!-- DOWNLOAD: set href to the release asset and remove aria-disabled when a build is published. -->
-    <a class="button" id="download" href="#" aria-disabled="true">Download coming soon</a>
-    <span class="meta">Requires macOS 14 or later</span>
+    <!-- DOWNLOAD: always serves the newest release asset named Local-Messages.zip from this repo. -->
+    <a class="button" id="download" href="https://github.com/clickconstruction/smstooling.github.io/releases/latest/download/Local-Messages.zip">Download for Mac</a>
+    <span class="meta">Test build 0.9.0 · macOS 14 or later · Apple Silicon and Intel</span>
   </div>
+
+  <section class="steps" aria-labelledby="first-launch">
+    <h2 id="first-launch">First launch</h2>
+    <p>This is a test build that Apple has not notarized yet, so macOS asks you to approve it once.</p>
+    <ol>
+      <li>Unzip the download and move <strong>Local Messages</strong> to your Applications folder.</li>
+      <li>Open it. macOS will block it the first time.</li>
+      <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll to Security, and choose <strong>Open Anyway</strong>.</li>
+      <li>In <strong>Privacy &amp; Security → Full Disk Access</strong>, turn on Local Messages, then quit and reopen it and choose <strong>Connect to Messages</strong>.</li>
+    </ol>
+  </section>
 
   <ul class="features">
     <li><strong>Local search</strong><span>Find messages across your conversations without leaving your Mac.</span></li>
