@@ -102,6 +102,18 @@
   }
   ul.features strong { display: block; margin-bottom: 4px; }
   ul.features span { color: var(--muted); font-size: 15px; }
+  figure.shot { margin: 0 0 40px; }
+  figure.shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 12px 28px rgba(0, 0, 0, .22));
+  }
+  figure.shot figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; text-align: center; }
+  @media (min-width: 1000px) {
+    /* Let the screenshots run a little wider than the text column. */
+    figure.shot { margin-left: -100px; margin-right: -100px; }
+  }
   footer {
     padding: 24px;
     border-top: 1px solid var(--line);
@@ -123,6 +135,14 @@
     <span class="meta">Test build 0.9.0 · macOS 14 or later · Apple Silicon and Intel</span>
   </div>
 
+  <figure class="shot">
+    <picture>
+      <source srcset="screenshots/conversation-dark.png" media="(prefers-color-scheme: dark)">
+      <img src="screenshots/conversation-light.png" width="1600" height="1113" alt="The Local Messages window: a list of conversations on the left and a group conversation about a kitchen remodel on the right.">
+    </picture>
+    <figcaption>Sample conversations, not real messages.</figcaption>
+  </figure>
+
   <section class="steps" aria-labelledby="first-launch">
     <h2 id="first-launch">First launch</h2>
     <p>This is a test build that Apple has not notarized yet, so macOS asks you to approve it once.</p>
@@ -139,6 +159,14 @@
     <li><strong>Retained attachments</strong><span>Photos, videos and files stay available as conversations load.</span></li>
     <li><strong>In-chat media</strong><span>Play videos and open link previews right in the conversation.</span></li>
   </ul>
+
+  <figure class="shot">
+    <picture>
+      <source srcset="screenshots/search-dark.png" media="(prefers-color-scheme: dark)">
+      <img src="screenshots/search-light.png" width="1600" height="1113" loading="lazy" alt="Search results for the word permit, listed from three different conversations.">
+    </picture>
+    <figcaption>Search every conversation at once. Results come from the history on your Mac.</figcaption>
+  </figure>
 </main>
 <footer>&copy; Click Construction</footer>
 </body>
