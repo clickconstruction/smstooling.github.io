@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local Messages — search iMessage and SMS history on your Mac</title>
-<meta name="description" content="Search your whole iMessage and SMS history on your Mac, keep attachments, play videos Messages won't, and let Claude read your messages. No account, no server.">
+<title>Local Messages for Mac — MCP for iMessage and SMS</title>
+<meta name="description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
 <link rel="canonical" href="https://smstooling.com/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,15 +12,15 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <!-- Messages and phones use this one beside the link preview. -->
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7fbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121b28" media="(prefers-color-scheme: dark)">
 
 <!-- How the page looks when its link is shared. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SMS Tooling">
 <meta property="og:url" content="https://smstooling.com/">
-<meta property="og:title" content="Local Messages — search iMessage and SMS history on your Mac">
-<meta property="og:description" content="A Mac app that searches every conversation, keeps your attachments, plays the videos Messages won't, and lets Claude read your messages. No account, no server.">
+<meta property="og:title" content="Local Messages for Mac — MCP for iMessage and SMS">
+<meta property="og:description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://smstooling.com/screenshots/share.jpg">
 <meta property="og:image:secure_url" content="https://smstooling.com/screenshots/share.jpg">
@@ -29,435 +29,251 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Local Messages: search your whole iMessage history. The app window shows a list of conversations.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Local Messages — search iMessage and SMS history on your Mac">
-<meta name="twitter:description" content="A Mac app that searches every conversation, keeps your attachments, plays the videos Messages won't, and lets Claude read your messages. No account, no server.">
+<meta name="twitter:title" content="Local Messages for Mac — MCP for iMessage and SMS">
+<meta name="twitter:description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
 <meta name="twitter:image" content="https://smstooling.com/screenshots/share.jpg">
 
-<!-- Tells search engines this page is about a piece of Mac software. -->
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Local Messages",
   "alternateName": "SMS Tooling",
-  "url": "https://smstooling.com/",
-  "image": "https://smstooling.com/screenshots/share.jpg",
-  "description": "A Mac app that searches your whole iMessage and SMS history, keeps attachments, plays videos Messages won't, and lets Claude read your messages through a local MCP server.",
+  "description": "Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.",
   "applicationCategory": "CommunicationApplication",
   "operatingSystem": "macOS 14 or later",
-  "downloadUrl": "https://github.com/clickconstruction/smstooling.github.io/releases/latest/download/Local-Messages.zip",
+  "softwareVersion": "0.10.1",
+  "downloadUrl": "https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.10.1/Local-Messages.zip",
+  "fileSize": "3.8 MB",
+  "url": "https://smstooling.com/",
   "screenshot": [
-    "https://smstooling.com/screenshots/conversation-light.png",
-    "https://smstooling.com/screenshots/search-light.png"
-  ],
-  "featureList": [
-    "Search message text, link titles and web addresses across every conversation",
-    "Local MCP server so Claude Code can read and search messages",
-    "Keeps full-quality copies of attachments on your Mac",
-    "Video player with fullscreen and frame stepping",
-    "Send text and files through Apple Messages",
-    "Optional indexed ledger of message history",
-    "Inbox, Unknown and Junk folders with unread filters"
-  ],
-  "publisher": { "@type": "Organization", "name": "Click Construction" }
-}
-</script>
-<script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "SMS Tooling",
-    "alternateName": "Local Messages",
-    "url": "https://smstooling.com/"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does it work with both iMessage and SMS?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. It shows whatever Messages on your Mac has: your iMessages, plus SMS texts if your iPhone forwards text messages to your Mac."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I search messages from years ago?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, as far back as Messages on this Mac keeps them. Search isn't limited to recent conversations."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to create an account or sign in?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. The app reads the history of the Messages account already signed in on your Mac."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are my messages uploaded anywhere?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. There is no server. The one exception is the Claude connection, which is off unless you turn it on; then the messages Claude reads go to Anthropic."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does it replace Apple Messages?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No, it works alongside it. Keep Messages signed in; Local Messages reads its history and hands it anything you send."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which Macs does it run on?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Any Mac on macOS 14 Sonoma or later, Apple silicon or Intel."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why does macOS say it can't be opened?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "This test build isn't notarized by Apple yet, so macOS blocks it until you approve it once. The steps are under First launch."
-        }
-      }
-    ]
-  }
-]
-</script>
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f7f7f5;
-    --fg: #16181d;
-    --muted: #5c6370;
-    --card: #ffffff;
-    --line: #e3e4e8;
-    --accent: #1f6feb;
-    --accent-fg: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0f1115;
-      --fg: #eceef2;
-      --muted: #9aa3b2;
-      --card: #171a21;
-      --line: #262a33;
-      --accent: #4c8dff;
-      --accent-fg: #0b0d12;
-    }
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background: var(--bg);
-    color: var(--fg);
-    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  main {
-    flex: 1;
-    width: 100%;
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 96px 24px 48px;
-  }
-  a { color: var(--accent); }
-  .eyebrow {
-    margin: 0 0 12px;
-    color: var(--muted);
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-  }
-  h1 {
-    margin: 0 0 16px;
-    font-size: clamp(36px, 7vw, 56px);
-    line-height: 1.05;
-    letter-spacing: -.02em;
-  }
-  h2 {
-    margin: 0 0 12px;
-    font-size: clamp(26px, 4.5vw, 34px);
-    line-height: 1.15;
-    letter-spacing: -.015em;
-  }
-  h3 { margin: 0 0 4px; font-size: 17px; }
-  section { margin: 0 0 64px; scroll-margin-top: 24px; }
-  section > p, section > ul, section > ol { color: var(--muted); }
-  section > p { margin: 0 0 16px; }
-  .lede { margin: 0 0 32px; color: var(--muted); font-size: 20px; max-width: 34em; }
-  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 40px; }
-  .button {
-    display: inline-block;
-    padding: 14px 26px;
-    border-radius: 12px;
-    background: var(--accent);
-    color: var(--accent-fg);
-    font-weight: 650;
-    text-decoration: none;
-  }
-  .button:hover { filter: brightness(1.08); }
-  .button:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
-  .meta { color: var(--muted); font-size: 15px; }
-
-  .cards {
-    margin: 20px 0 0;
-    display: grid;
-    gap: 12px;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-  }
-  .card {
-    padding: 18px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-  }
-  .card p { margin: 0; color: var(--muted); font-size: 15px; }
-  .card p + p { margin-top: 8px; }
-  .also { margin-top: 16px; font-size: 15px; }
-
-  .panel {
-    padding: 20px 22px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-  }
-  .panel + .panel { margin-top: 12px; }
-  .panel p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
-  .panel p:last-child { margin-bottom: 0; }
-  .panel ol, .panel ul { margin: 0; padding-left: 22px; font-size: 15px; }
-  .panel li + li { margin-top: 6px; }
-  .panel strong { color: var(--fg); }
-
-  ul.asks { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  ul.asks li {
-    padding: 8px 14px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    color: var(--fg);
-    font-size: 15px;
-  }
-
-  ul.plain { margin: 0; padding-left: 22px; }
-  ul.plain li + li { margin-top: 8px; }
-  ul.plain strong { color: var(--fg); }
-
-  .faq h3 { margin-top: 22px; }
-  .faq p { margin: 0; color: var(--muted); }
-
-  figure.shot { margin: 0 0 64px; }
-  figure.shot img {
-    display: block;
-    width: 100%;
-    height: auto;
-    filter: drop-shadow(0 12px 28px rgba(0, 0, 0, .22));
-  }
-  figure.shot figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; text-align: center; }
-  @media (min-width: 1000px) {
-    /* Let the screenshots run a little wider than the text column. */
-    figure.shot { margin-left: -100px; margin-right: -100px; }
-  }
-  footer {
-    padding: 24px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 14px;
-    text-align: center;
-  }
-  footer p { margin: 0 auto; max-width: 46em; }
-  footer p + p { margin-top: 6px; }
-</style>
+    "https://smstooling.com/screenshots/search-light.png",
+    "https://smstooling.com/screenshots/conversation-light.png"
+  ]
+}</script>
+<link rel="stylesheet" href="/style.css?v=7bd95c0b19">
+<script src="/site.js?v=0bcaedb427" defer></script>
 </head>
 <body>
-<main>
-  <p class="eyebrow">Local Messages · from SMS Tooling</p>
-  <h1>Search your whole iMessage history on your Mac.</h1>
-  <p class="lede">Local Messages is a Mac app for the Messages account you already use. Find any message or link in any conversation, keep your attachments, play the videos Messages won't, and let Claude read your messages when you ask it to. No account, no server.</p>
+<div id="lm-agents">
+<a class="skip" href="#main">Skip to content</a>
+<noscript>
+<style>
+#lm-agents :is(.hamb,.story,.invitation,.local-show .data,.choice,.how,.termnav,.termfoot,.finding,.field,[data-example]){display:none}
+#lm-agents .mailhero{background:var(--paper);padding-bottom:26px}
+#lm-agents .bar{flex-wrap:wrap}
+#lm-agents .navset{position:static;display:flex;flex-wrap:wrap;order:3;width:100%;box-shadow:none;padding:0}
+</style>
+</noscript>
 
-  <div class="cta">
-    <!-- DOWNLOAD: always serves the newest release asset named Local-Messages.zip from this repo. -->
-    <a class="button" id="download" href="https://github.com/clickconstruction/smstooling.github.io/releases/latest/download/Local-Messages.zip">Download for Mac</a>
-    <span class="meta">Test build 0.9.0 · macOS 14 or later · Apple Silicon and Intel</span>
+<div class="siblings"><span>Click Construction</span><div><a href="#overview" aria-current="page">Local Messages</a><a href="https://mailtooling.com/">Local Mail</a></div></div>
+<header class="bar">
+ <a class="logo" href="#overview"><img class="mark" src="/favicon.svg" width="32" height="32" alt="">Local Messages</a>
+ <nav id="navigation" class="navset" aria-label="Site navigation"><a href="#overview" aria-current="page">Overview</a><a href="#features">App</a><a href="#tools">MCP tools</a><a href="#setup">Setup</a><a href="#privacy">Privacy</a><a href="#help">Help</a></nav>
+ <a class="chip" href="#download">Download</a>
+ <button class="hamb" aria-label="Navigation" aria-controls="navigation" aria-expanded="false">Menu</button>
+</header>
+<main id="main" tabindex="-1">
+<section id="overview" class="local-show" aria-label="Connected tools demonstration" data-view="home">
+ <div class="mailhero">
+  <div class="kicker">Local models · Preview</div>
+  <h1>Ask your messages. <em>On your Mac.</em></h1>
+  <p class="invitation">With MCP, your agent can <span><button data-tool="calendar" aria-controls="visit-calendar">schedule a meeting</button>,</span> <span><button data-tool="reply" aria-controls="visit-reply">draft a reply</button>,</span> <span>and <button data-tool="form" aria-controls="visit-form">fill out a visitor form</button>.</span></p>
+  <noscript><p>Search iMessage and SMS with a compatible MCP client. Enable JavaScript to try the interactive example.</p></noscript>
+  <div class="story">
+   <div class="termbar"><i></i><i></i><i></i><span>Friday’s walkthrough</span><small>· Interactive demo</small><button data-restart>Reset</button></div>
+   <div class="sides">
+    <div class="samples" id="maya-notes">
+     <div class="evidence"><b>Local Mail</b><time>Tue, Jun 15 · To Alex Morgan</time><p>Maya Chen · Hi Alex, can you join me at the lake cabin Friday at 9 AM for a 30-minute walkthrough? Please fill out the visitor form for Gate 2.</p></div>
+     <button class="filelink" data-tool="form" aria-controls="visit-form">Visitor form.pdf ↗</button>
+     <div class="evidence"><b>Local Messages</b><time>Thu, Jun 17 · 4:10 PM</time><p>Maya Chen · Let’s move tomorrow’s walkthrough to 10:30 AM. Same place.</p></div>
+     <div class="choice" role="group" aria-label="Saved on this Mac">
+      <button data-cache="all" aria-pressed="true">Both saved</button>
+      <button data-cache="mail" aria-pressed="false">Mail only</button>
+      <button data-cache="texts" aria-pressed="false">Texts only</button>
+     </div>
+    </div>
+    <div class="conclusion">
+     <div class="toolnav" role="group" aria-label="Review your agent’s work">
+      <button data-tool="calendar" aria-controls="visit-calendar">Calendar</button>
+      <button data-tool="reply" aria-controls="visit-reply">Reply</button>
+      <button data-tool="form" aria-controls="visit-form">Visitor form</button>
+     </div>
+     <div class="previews" aria-live="polite">
+      <section data-panel="calendar" id="visit-calendar">
+       <div class="datebar"><div data-tile><span>JUN</span><b>18</b></div><div><h3>Cabin walkthrough</h3><p data-date></p></div></div>
+       <div class="slot"><b data-duration></b><p data-location></p><p>With Maya Chen</p></div>
+       <p class="origin" data-context></p>
+      </section>
+      <section data-panel="reply" id="visit-reply" hidden>
+       <h3 data-draft-heading></h3>
+       <p data-envelope>To &nbsp; Maya Chen &lt;maya@example.com&gt;</p>
+       <textarea id="maya-reply" autocomplete="off" data-edit="body" aria-label="Unsent reply to Maya" rows="5" spellcheck="false"></textarea>
+       <p class="origin">Sample draft · Unsent</p>
+      </section>
+      <section data-panel="form" id="visit-form" hidden>
+       <h3>Visitor registration</h3>
+       <div data-ticket><p>Lake cabin · Gate 2</p>
+        <div class="duo"><label>Visitor<input autocomplete="off" data-edit="visitor" required></label><label>Host<input autocomplete="off" data-edit="host" required></label></div>
+        <label>Purpose of visit<input autocomplete="off" data-edit="reason" required></label>
+        <p class="arrival">Arrival &nbsp; <b data-form-time></b></p>
+       </div>
+       <p data-unavailable>The visitor form was attached to Maya’s email. Save it on your Mac to fill it out.</p>
+      </section>
+     </div>
+     <div class="toolfoot"><button class="cta" data-commit>Add to demo calendar</button><span data-count aria-live="polite"></span></div>
+    </div>
+   </div>
   </div>
-
-  <figure class="shot">
-    <picture>
-      <source srcset="screenshots/conversation-dark.png" media="(prefers-color-scheme: dark)">
-      <img src="screenshots/conversation-light.png" width="1600" height="1113" fetchpriority="high" alt="The Local Messages window: a list of conversations on the left and a group conversation about a kitchen remodel on the right.">
-    </picture>
-    <figcaption>Sample conversations, not real messages.</figcaption>
-  </figure>
-
-  <section id="features" aria-labelledby="features-title">
-    <h2 id="features-title">What it does</h2>
-    <p>Everything works on the iMessage and SMS history that Messages already keeps on your Mac.</p>
-    <div class="cards">
-      <div class="card">
-        <h3>Search every conversation at once</h3>
-        <p>Type a word, a name, a number or part of a web address. Results come from message text, link titles and URLs across your whole history, not only recent chats. Open one and you land on that message with the conversation around it.</p>
-      </div>
-      <div class="card">
-        <h3>Let Claude read your messages</h3>
-        <p>Switch on the built-in local server and Claude Code can list what's unread, pull up a conversation, or search by person, keyword and date. It can't send, edit or mark anything read. <a href="#claude">How it works</a></p>
-      </div>
-      <div class="card">
-        <h3>Keep attachments Messages lets go</h3>
-        <p>As conversations load, photos, videos and files are copied at full quality into a folder on your Mac. They stay there even if the original later disappears from Messages.</p>
-      </div>
-      <div class="card">
-        <h3>Play the video Messages won't</h3>
-        <p>Video attachments open in their own player with fullscreen, seeking and frame-by-frame stepping, and QuickTime as a fallback. YouTube and X links can play inside the conversation.</p>
-      </div>
-      <div class="card">
-        <h3>Reply without switching apps</h3>
-        <p>Send text and files to any existing conversation. Sending goes through Apple Messages, so it uses the account, number and delivery you already have.</p>
-      </div>
-      <div class="card">
-        <h3>A history that outlasts clean-up</h3>
-        <p>Turn on the optional ledger and the app keeps its own indexed copy of your messages. Search gets faster, and messages that Messages expires by itself stay findable. Anything you delete, or that its sender takes back, is erased from the ledger too.</p>
-      </div>
-      <div class="card">
-        <h3>See what's actually unread</h3>
-        <p>Inbox, Unknown and Junk folders, an Unread only filter, and counts worked out the way Messages works them out. Reading a conversation here doesn't mark it read or send a read receipt.</p>
-      </div>
-      <div class="card">
-        <h3>Messages shown for what they are</h3>
-        <p>Reactions sit on the message they belong to. Links become preview cards, Apple Cash payments show their amount and direction, shared map links show a map, and your own messages show whether they were delivered or read.</p>
-      </div>
-    </div>
-    <p class="also">Also: pin conversations, give a contact or group your own display name, quote and forward messages, and open, save or Quick Look any attachment.</p>
-  </section>
-
-  <figure class="shot">
-    <picture>
-      <source srcset="screenshots/search-dark.png" media="(prefers-color-scheme: dark)">
-      <img src="screenshots/search-light.png" width="1600" height="1113" loading="lazy" alt="Search results for the word permit, listed from three different conversations.">
-    </picture>
-    <figcaption>One search, every conversation. Results come from the history on your Mac.</figcaption>
-  </figure>
-
-  <section id="claude" aria-labelledby="claude-title">
-    <h2 id="claude-title">Use your messages with Claude</h2>
-    <p>Local Messages includes a small server that speaks the Model Context Protocol (MCP), the standard way to give Claude tools. It runs on your Mac, stays off until you turn it on, and accepts requests only from the same Mac and only with a private token. Then you can ask Claude Code things like:</p>
-    <ul class="asks">
-      <li>What did I miss today?</li>
-      <li>What did Sam say about the permit last month?</li>
-      <li>Find the address Maya sent me in October.</li>
-      <li>Summarize the remodel group chat since Monday.</li>
-    </ul>
-    <div class="panel">
-      <h3>What Claude can do</h3>
-      <ul>
-        <li>List unread conversations and read the unread messages in them.</li>
-        <li>Find conversations by a person's name or number.</li>
-        <li>Read a conversation, a page at a time.</li>
-        <li>Search by keyword, sender and date range, in any combination.</li>
-        <li>Find, open and export attachments, only if you turn on a second, separate switch.</li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h3>What it can't do</h3>
-      <p>There is no tool that sends, edits, deletes or marks anything read. Claude gets to read, and nothing else.</p>
-    </div>
-    <div class="panel">
-      <h3>Set it up</h3>
-      <ol>
-        <li>In Local Messages, open <strong>Settings → Claude</strong> and turn on <strong>Let Claude read messages</strong>.</li>
-        <li>Choose <strong>Copy Setup Command</strong> and run it once in Terminal.</li>
-        <li>Start a new Claude Code session. Local Messages has to be running for the tools to work.</li>
-      </ol>
-    </div>
-    <div class="panel">
-      <h3>Worth knowing</h3>
-      <p>Message text that Claude reads is sent to Anthropic, the company that makes Claude, like anything else you show it. The setup command contains your access token, so treat it like a password.</p>
-    </div>
-  </section>
-
-  <section id="privacy" aria-labelledby="privacy-title">
-    <h2 id="privacy-title">What stays on your Mac</h2>
-    <ul class="plain">
-      <li><strong>No account and no server.</strong> The app uses the Messages account already signed in on your Mac. There is nothing to sign up for, and your messages are never sent to us.</li>
-      <li><strong>Read-only.</strong> Apple's message database is opened read-only. The app never edits it.</li>
-      <li><strong>No analytics.</strong> The app doesn't track what you do or report back.</li>
-      <li><strong>What it stores.</strong> Kept attachments, and the ledger if you turn it on, are ordinary files in your user folder. They aren't uploaded anywhere, and they stay until you remove them.</li>
-      <li><strong>When it goes online.</strong> Link previews and in-chat video players can contact the websites that were linked; online previews can be switched off in Settings. If you connect Claude, what Claude reads goes to Anthropic.</li>
-      <li><strong>Why Full Disk Access.</strong> macOS protects the Messages database, and Full Disk Access is the one permission that lets an app read it. It is a broad permission, which is why this page spells out what the app does with it.</li>
-    </ul>
-  </section>
-
-  <section id="install" aria-labelledby="first-launch">
-    <h2 id="first-launch">First launch</h2>
-    <p>This is a test build that Apple has not notarized yet, so macOS asks you to approve it once.</p>
-    <div class="panel">
-      <ol>
-        <li>Unzip the download and move <strong>Local Messages</strong> to your Applications folder.</li>
-        <li>Open it. macOS will block it the first time.</li>
-        <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll to Security, and choose <strong>Open Anyway</strong>.</li>
-        <li>In <strong>Privacy &amp; Security → Full Disk Access</strong>, turn on Local Messages, then quit and reopen it and choose <strong>Connect to Messages</strong>.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="limits" aria-labelledby="limits-title">
-    <h2 id="limits-title">What it doesn't do</h2>
-    <ul class="plain">
-      <li><strong>Replace Messages.</strong> Apple Messages has to stay signed in on your Mac. It still does the sending and receiving.</li>
-      <li><strong>Start new conversations.</strong> You can reply in any conversation that already exists.</li>
-      <li><strong>Send reactions, edit or unsend.</strong> A menu item takes you to the same message in Apple Messages to do those there.</li>
-      <li><strong>Promise to survive every macOS update.</strong> Apple doesn't document how Messages stores its history, so a system update can break something until the app catches up.</li>
-    </ul>
-  </section>
-
-  <section id="questions" class="faq" aria-labelledby="questions-title">
-    <h2 id="questions-title">Questions</h2>
-
-    <h3>Does it work with both iMessage and SMS?</h3>
-    <p>Yes. It shows whatever Messages on your Mac has: your iMessages, plus SMS texts if your iPhone forwards text messages to your Mac.</p>
-
-    <h3>Can I search messages from years ago?</h3>
-    <p>Yes, as far back as Messages on this Mac keeps them. Search isn't limited to recent conversations.</p>
-
-    <h3>Do I need to create an account or sign in?</h3>
-    <p>No. The app reads the history of the Messages account already signed in on your Mac.</p>
-
-    <h3>Are my messages uploaded anywhere?</h3>
-    <p>No. There is no server. The one exception is the Claude connection, which is off unless you turn it on; then the messages Claude reads go to Anthropic.</p>
-
-    <h3>Does it replace Apple Messages?</h3>
-    <p>No, it works alongside it. Keep Messages signed in; Local Messages reads its history and hands it anything you send.</p>
-
-    <h3>Which Macs does it run on?</h3>
-    <p>Any Mac on macOS 14 Sonoma or later, Apple silicon or Intel.</p>
-
-    <h3>Why does macOS say it can't be opened?</h3>
-    <p>This test build isn't notarized by Apple yet, so macOS blocks it until you approve it once. The steps are under <a href="#install">First launch</a>.</p>
-  </section>
-
-  <div class="cta">
-    <a class="button" href="https://github.com/clickconstruction/smstooling.github.io/releases/latest/download/Local-Messages.zip">Download for Mac</a>
-    <span class="meta">Test build 0.9.0 · macOS 14 or later · Apple Silicon and Intel</span>
+ </div>
+ <div class="data"><p>This demo simulates an agent using Local Messages, Local Mail, a calendar and a form tool. Nothing is sent, scheduled or submitted outside the preview.</p></div>
+ <section class="bodycopy" id="offline">
+  <h2>Choose where the model runs.</h2>
+  <p class="sub">Local Messages gives your assistant tools to search iMessage and SMS on your Mac through the Model Context Protocol (MCP). Your assistant needs separate tools for email, calendars and forms.</p>
+  <p class="notice">Offline setups are in testing. Download a model that supports tool calling before you disconnect.</p>
+  <div class="choice" role="group" aria-label="Local model setup">
+   <button data-route="codex" aria-pressed="true">Codex CLI + Ollama</button>
+   <button data-route="studio" aria-pressed="false">LM Studio</button>
   </div>
+  <div class="how" aria-live="polite">
+   <div><span class="count">01 / LOCAL MODEL</span><h3 data-model-title>Run the model in Ollama</h3><p data-model-copy></p></div>
+   <div><span class="count">02 / LOCAL TOOLS</span><h3 data-host-title>Connect Codex to Messages</h3><p data-host-copy></p></div>
+  </div>
+  <details><summary>How would I check that it works offline?</summary><p>Use a test conversation with a known answer. Disable web tools, online previews and cloud fallback. With the internet disconnected, start a fresh session and verify that the assistant finds the answer and can show the matching text. Stop the model and repeat. It should report that the model is unavailable.</p></details>
+  <details><summary>What if my model can’t use tools?</summary><p>Search in Local Messages yourself. You can copy a short, non-sensitive excerpt into a local chat to summarize it. A model without tool calling cannot run this search on its own through the proposed setup.</p></details>
+  <details><summary>What changes when I connect Local Mail?</summary><p>Local Mail already offers optional local AI. For this example, an external assistant needs separate access to saved email and texts. Allow only read and search tools. New mail, missing files and sending still need a connection.</p><a class="link" href="https://mailtooling.com/">Visit Local Mail →</a></details>
+  <div class="actions"><a class="cta" href="#features">Explore Local Messages →</a><a class="link" href="#privacy">Privacy &amp; permissions →</a></div>
+ </section>
+</section>
+<section data-view="home" id="features" aria-label="App features">
+ <div class="hero" aria-label="MCP homepage">
+  <div>
+   <div class="kicker">Local Messages · macOS</div>
+   <h2 class="product-title">MCP for <span>iMessage &amp; SMS</span></h2>
+   <p class="lead">Ask <b>Codex</b> or <b>Claude Code</b> who’s waiting on a reply. Prefer to run AI on your Mac? Explore our local model preview.</p>
+   <div class="actions"><a class="cta" href="#download">Download for Mac</a><a class="link" href="#offline">Local models →</a></div>
+   <div class="meta"><a href="#releases">Test build 0.10.1</a> · macOS 14+<br>Free for noncommercial use</div>
+  </div>
+  <div class="terminal" id="examples" aria-label="Illustrative MCP session using fictional messages">
+   <div class="termbar"><i></i><i></i><i></i><span>Local Messages</span><small>MCP demo</small></div>
+   <div class="termnav" role="group" aria-label="Example questions"><button data-case="0" aria-pressed="true">Follow-ups</button><button data-case="1" aria-pressed="false">Unread</button><button data-case="2" aria-pressed="false">Files</button><button data-case="3" aria-pressed="false">Mail + texts</button></div>
+   <div class="output" aria-live="polite">
+    <div class="cmd"><b aria-hidden="true">❯</b><span>What did I promise to send this week?</span></div>
+    <div class="toolsline">local-messages · search_messages</div>
+    <div class="reply"><div class="tag">Sample answer</div><div class="answer"><p><b>Maya · Thursday</b><br>Send the revised kitchen floor plan.</p><p><b>Jules · Friday</b><br>Share the final tile estimate before noon.</p></div></div>
+   </div>
+   <div class="termfoot"><button data-source aria-controls="lm-proof" aria-expanded="false">View 2 sample messages ↓</button><span>Fictional data</span></div>
+   <div class="source" id="lm-proof" hidden></div>
+  </div>
+ </div>
+ <section class="clients" id="clients" aria-label="Assistant compatibility">
+  <div class="clhead"><h2>Choose your assistant.</h2><a class="link" href="#setup">Setup guide →</a></div>
+  <div class="choice" data-select role="group" aria-label="MCP client"></div>
+  <div class="finding" aria-live="polite"><b data-status></b><span data-why></span></div>
+ </section>
+ <div class="data"><p><b>The server runs on your Mac.</b> Your AI client may send retrieved content to its provider. The Local Messages tools can’t send, edit, delete or mark texts read.</p><a class="link" href="#privacy">How access works →</a></div>
+ <section class="bodycopy walk" id="start">
+  <h2>From install to your first question.</h2>
+  <div class="grid">
+   <div><span class="count">01 / MAC</span><h3>Connect your history</h3><p>Install Local Messages and review Full Disk Access so it can read the history Apple Messages keeps on this Mac.</p><a class="link" href="#download">Check compatibility →</a></div>
+   <div><span class="count">02 / MCP</span><h3>Enable the local server</h3><p>In Settings → Claude, enable message access. This switch starts the same local MCP server for every client.</p><a class="link" href="#setup">Setup guide →</a></div>
+   <div><span class="count">03 / YOUR ASSISTANT</span><h3>Ask about a conversation</h3><p>Connect your client and keep Local Messages running. Ask “Which unread texts need a reply?”</p><a class="link" href="#tools">Explore MCP tools →</a></div>
+  </div>
+ </section>
+ <section class="bodycopy walk tour" aria-labelledby="app-title">
+ <h2 id="app-title">Your messages, even without an assistant.</h2>
+ <p>Search conversations, filter unread texts and reply in existing chats through Apple Messages. Keep copies of attachments, play videos and turn on the optional ledger for a searchable local index.</p>
+ <div class="shots"><a href="/screenshots/conversation-light.png"><picture>
+ <source srcset="/screenshots/conversation-dark.png" media="(prefers-color-scheme: dark)">
+ <img src="/screenshots/conversation-light.png" width="1600" height="1113" loading="lazy" alt="Local Messages showing a group conversation and the inbox sidebar">
+</picture></a><a href="/screenshots/search-light.png"><picture>
+ <source srcset="/screenshots/search-dark.png" media="(prefers-color-scheme: dark)">
+ <img src="/screenshots/search-light.png" width="1600" height="1113" loading="lazy" alt="Search results for a permit across three conversations">
+</picture></a></div>
+ <div class="actions"><a class="cta" href="#download">Download for Mac</a><a class="link" href="#setup">First launch guide →</a></div>
+</section>
+ <div class="paircall"><div><div class="kicker">Meet Local Mail</div><h2>Your agent. <em>Every inbox.</em></h2><p>Did Friday’s walkthrough move? Compare the emailed invitation with Maya’s latest text.</p></div><div><a class="cta" href="#overview">Try the combined demo →</a><a class="link" href="https://mailtooling.com/">Explore Local Mail →</a></div></div>
+ <section class="more">
+  <details><summary>What is MCP?</summary><p>Model Context Protocol gives an AI client tools it can call. Local Messages provides the tools for reading your Mac’s message history. A compatible assistant can use them to answer your questions.</p></details>
+  <details><summary>Can I use another MCP client?</summary><p>A client needs to reach this Mac’s local server and support Streamable HTTP with bearer authentication. See the client guide for test results. A cloud-only connection cannot reach this local address directly.</p></details>
+  <details><summary>Can I use Local Messages without an AI assistant?</summary><p>Yes. Leave MCP off and use the Mac app to search conversations, keep attachments, filter unread chats and reply through Apple Messages.</p></details>
+ </section>
+</section>
+<section class="bodycopy directory" data-view="tools" id="tools">
+ <span class="badge">Model Context Protocol</span>
+ <h2>Local Messages MCP tools.</h2><p class="sub">Six tools are available with message access. Three more appear if you separately enable attachment access.</p>
+ <h3>Read and search conversations</h3>
+ <details open><summary><code>search_messages</code></summary><p>Search by keyword, sender or date range. Try “Which tile estimate did Jules send last Friday?”</p><button class="link" data-example="0">See the follow-up example →</button></details>
+ <details><summary><code>list_unread_conversations</code></summary><p>List the chats with unread messages so you can decide which to review first.</p></details>
+ <details><summary><code>get_unread_messages</code></summary><p>Read unread messages without clearing the unread state.</p><button class="link" data-example="1">See the unread example →</button></details>
+ <details><summary><code>find_conversations</code></summary><p>Find a conversation using a contact name or number.</p></details>
+ <details><summary><code>get_conversation_messages</code></summary><p>Read a conversation one page at a time. Bring the surrounding replies into a summary.</p></details>
+ <h3>Update the local index</h3>
+ <details><summary><code>refresh</code></summary><p>Update the local ledger when enabled. This changes the app’s copy, leaving Apple’s history untouched.</p></details>
+ <h3>Optional attachment access</h3>
+ <p>Attachment access starts off. Enable it only if you want your assistant to find, open and export files. A connected assistant may share contents with its provider.</p>
+ <details><summary><code>find_attachments</code></summary><p>Find matching files across conversations.</p><button class="link" data-example="2">See the file example →</button></details>
+ <details><summary><code>get_attachment</code></summary><p>Open one available attachment for the assistant to read.</p></details>
+ <details><summary><code>export_attachments</code></summary><p>Save copies of selected attachments in the app’s local storage. This writes files on your Mac.</p></details>
+ <a class="link end" href="#setup">Connect an assistant →</a>
+</section>
+<section class="bodycopy" data-view="privacy" id="privacy">
+ <span class="badge">Privacy &amp; permissions</span>
+ <h2>What can your assistant read?</h2><p class="sub">The MCP server runs on your Mac. Your client can pass tool results to its model provider. With Claude Code, that can be Anthropic. With Codex, that can be OpenAI. SMS Tooling doesn’t receive your conversations.</p>
+ <div class="step"><div><h3>Messages history</h3><p>Full Disk Access is broad. Local Messages uses it to read Apple’s protected Messages database. It opens the database read-only. When you reply, Apple Messages handles delivery.</p></div></div>
+ <div class="step"><div><h3>Attachments and the optional ledger</h3><p>Kept files are separate copies on your Mac. Turning on the ledger creates a local index of messages. Removing an original attachment in Messages can leave a kept copy behind.</p></div></div>
+ <div class="step"><div><h3>Links and media</h3><p>Online previews and embedded players can contact the sites in a conversation. You can turn off online previews in Settings.</p></div></div>
+ <div class="step"><div><h3>MCP is optional</h3><p>MCP is off by default. While it’s on, local programs with the access token can read your history. Review your client’s data settings. Attachment contents require a second switch. The tools cannot send, edit, delete or mark messages read.</p></div></div>
+ <div class="step"><div><h3>Local models</h3><p>Running a model on this Mac is one part of an offline setup. Your client can still use web search, remote tools or cloud models. Check the entire connection before using sensitive content.</p><a class="link" href="#offline">Explore offline use →</a></div></div>
+ <a class="link end" href="#setup">Review setup →</a>
+</section>
+<section class="bodycopy" data-view="setup" id="setup">
+ <span class="badge">MCP setup · macOS</span>
+ <h2>Connect your assistant.</h2><p class="sub">Use a Mac with macOS 14 or later. Confirm that your chats appear in Apple Messages, then choose your client.</p>
+ <div class="choice" data-select aria-label="Setup instructions" role="group"></div>
+ <a class="link guide" href="#offline">Using Ollama or LM Studio? See the local model preview →</a>
+ <div class="step" id="install"><span>1</span><div><h3 id="first-launch">Check the download</h3><p>Get the ZIP from the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.10.1">official GitHub release</a> and compare its checksum. This test build has not been notarized by Apple. Unzip it and move Local Messages to Applications.</p><a class="link" href="#download">View release details →</a></div></div>
+ <div class="step"><span>2</span><div><h3>Open the app you installed</h3><p>If macOS blocks the first launch, review the warning under System Settings → Privacy &amp; Security. Only choose Open Anyway if you trust the source and verified the file.</p></div></div>
+ <div class="step"><span>3</span><div><h3>Connect your history</h3><p>Review Full Disk Access in Privacy &amp; Security. If you grant it, quit and reopen that same copy of Local Messages. Choose Connect to Messages.</p><a class="link" href="#privacy">Understand Full Disk Access →</a></div></div>
+ <div class="step" id="claude"><span>4</span><div><h3>Start the MCP server</h3><p>Open Local Messages → Settings → Claude and enable <b>Let Claude read messages</b>. The name reflects the original integration. The server also accepts compatible MCP clients running on this Mac.</p><p>Keep attachment access off unless needed. Treat the setup command and token as private. Never paste either into an AI chat.</p></div></div>
+ <div class="step"><span>5</span><div><h3 data-client-heading>Configure your client</h3><p data-client-guide>Use a local MCP client with Streamable HTTP and the app’s private bearer token. The setup command in the app is for Claude Code.</p><p><code>http://127.0.0.1:47625/mcp</code></p><p data-client-proof class="notice"></p></div></div>
+ <div class="step"><span>6</span><div><h3>Check the connection</h3><p>Keep Local Messages open. Start a fresh session and check the tool list. Look for six standard tools. If you’re comfortable sharing message information with your provider, ask “Which conversations are unread?”</p><a class="link" href="#tools">Review the tools →</a></div></div>
+ <details><summary>How do I disconnect?</summary><p>Turn off Let Claude read messages under Settings → Claude. The local server stops. This cannot retract data already shared with a provider.</p></details>
+ <details><summary>Access is on but the inbox is empty</summary><p>Check that the app you opened is the copy in Applications. Save drafts, quit all copies, reopen just that one and reconnect. Check that Apple Messages has history on this Mac.</p></details>
+</section>
+<section class="bodycopy" data-view="releases" id="releases">
+ <span class="badge">Releases &amp; roadmap</span>
+ <h2>What you can download today.</h2><p class="sub">See the <a href="https://github.com/clickconstruction/smstooling.github.io/releases">public releases on GitHub</a> for download history.</p>
+ <div class="downloadline"><div><h3>Local Messages 0.10.1</h3><small>Includes the local MCP server · Public test build · macOS 14+</small></div><a class="cta" href="#download">Download details →</a></div>
+ <div class="step"><div><h3>In testing · Reactions</h3><p>We’re testing right-click shortcuts for the six classic reactions and Apple’s emoji picker. These are development features. The public app can open the message in Apple Messages for you.</p></div></div>
+ <div class="step"><div><h3>In testing · Updated conversations</h3><p>We’re refining avatar groups, message previews, receipt placement and timestamps in the sidebar.</p></div></div>
+ <a class="link end" href="#help">Feedback and support →</a>
+</section>
+<section class="bodycopy" data-view="help" id="help">
+ <span class="badge">Help &amp; licensing</span>
+ <h2>How can we help?</h2><p class="sub">Start with your question or browse the first launch guide.</p>
+ <label class="field"><input data-help type="text" placeholder="Search help, e.g. permissions" aria-label="Search help articles"></label>
+ <div class="end" id="questions" data-articles>
+ <details><summary>My assistant can’t find the MCP tools</summary><p>Keep Local Messages open, confirm message access is on under Settings → Claude, then start a new session in your client. Keep your setup command private.</p><a class="link" href="#setup">Review MCP setup →</a></details>
+ <details><summary>Setup &amp; permissions</summary><p>Full Disk Access is required to read the history on this Mac. If you see a permission warning, check for multiple copies before changing settings.</p><a class="link" href="#setup">First launch guide →</a></details>
+ <details><summary>Search and missing SMS messages</summary><p>Local Messages can search the history available on your Mac. For SMS, check whether the texts are visible in Apple Messages and whether your iPhone forwards them.</p></details>
+ <details><summary>Attachments and storage</summary><p>Kept photos, files and videos occupy space on your Mac, independently of Apple’s copies. The optional message ledger also uses local disk space.</p></details>
+ <details><summary>Client access and privacy</summary><p>The MCP server is local. A connected assistant can transmit what it reads to its model provider. The setup command includes a private token. Keep it out of screenshots and support requests.</p><a class="link" href="#privacy">See data sharing →</a></details>
+ <details><summary>Personal and commercial licensing</summary><p>0.10.1 uses the PolyForm Noncommercial License 1.0.0. Commercial use needs a separate license from Click Construction. See LICENSE.md inside the app for the terms.</p></details>
+ <details><summary>Report an issue or suggest a feature</summary><p>Include the app version, macOS version, what you tried and what you expected. Leave out private conversations, phone numbers and setup commands.</p><a class="link" href="https://github.com/clickconstruction/smstooling.github.io/issues/new">Open a public GitHub issue →</a></details>
+ <details id="limits"><summary>What are the app’s limits?</summary><p>Keep Apple Messages signed in. It handles delivery. Local Messages can reply to existing conversations. To start a new one, send a reaction, edit or unsend a message, open Apple Messages. macOS changes can affect compatibility.</p></details>
+ <p data-nomatch hidden>No matches. Try “storage” or “setup”.</p>
+ </div>
+</section>
+<section class="bodycopy" data-view="download" id="download">
+ <span class="badge">Download for Mac</span>
+ <h2>Local Messages 0.10.1</h2><p class="sub">Public test build for macOS 14 Sonoma or later. Runs on Apple silicon and Intel.</p>
+ <div class="downloadline"><div><h3>Local-Messages.zip</h3><small>3.8 MB · GitHub Releases</small></div><a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.10.1/Local-Messages.zip">Download ZIP</a></div>
+ <div class="step"><div><h3>Before you open it</h3><p>This test build is not notarized by Apple. The app needs Full Disk Access to read your Messages history.</p><a class="link" href="#setup">First launch guide →</a></div></div>
+ <div class="step"><div><h3>Free for noncommercial use</h3><p>PolyForm Noncommercial License 1.0.0. For commercial use, you need a separate license from Click Construction.</p><a class="link" href="#help">Licensing and support →</a></div></div>
+ <details><summary>Verify the ZIP with SHA-256</summary><p>Compare the file’s SHA-256 checksum with the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.10.1">GitHub release</a>.</p><p><code>9c1f256c2ed8718275ddffbf8fff017eb71db7f0e1255be6c55e89849d9be01a</code></p></details>
+</section>
 </main>
-<footer>
-  <p>&copy; Click Construction</p>
-  <p>Local Messages is an independent app and is not affiliated with Apple or Anthropic. iMessage, Messages, Mac and macOS are trademarks of Apple Inc. Claude is a trademark of Anthropic.</p>
-</footer>
+<footer class="base"><span>© Click Construction · SMS Tooling</span><a href="https://mailtooling.com/">Local Mail →</a><a href="#privacy">Privacy</a><a href="#help">Support &amp; licensing</a><a href="#releases">What’s new</a></footer>
+</div>
 </body>
 </html>
