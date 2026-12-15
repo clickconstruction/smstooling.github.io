@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local Messages for Mac — MCP for iMessage and SMS</title>
-<meta name="description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
+<meta name="description" content="Search iMessage and SMS on your Mac. Use Ask inside Local Messages to summarize a chat, find plans or draft a reply. Connect other assistants through MCP.">
 <link rel="canonical" href="https://smstooling.com/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="SMS Tooling">
 <meta property="og:url" content="https://smstooling.com/">
 <meta property="og:title" content="Local Messages for Mac — MCP for iMessage and SMS">
-<meta property="og:description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
+<meta property="og:description" content="Search iMessage and SMS on your Mac. Use Ask inside Local Messages to summarize a chat, find plans or draft a reply. Connect other assistants through MCP.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://smstooling.com/screenshots/share.jpg">
 <meta property="og:image:secure_url" content="https://smstooling.com/screenshots/share.jpg">
@@ -30,7 +30,7 @@
 <meta property="og:image:alt" content="Local Messages: search your whole iMessage history. The app window shows a list of conversations.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Local Messages for Mac — MCP for iMessage and SMS">
-<meta name="twitter:description" content="Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.">
+<meta name="twitter:description" content="Search iMessage and SMS on your Mac. Use Ask inside Local Messages to summarize a chat, find plans or draft a reply. Connect other assistants through MCP.">
 <meta name="twitter:image" content="https://smstooling.com/screenshots/share.jpg">
 
 <script type="application/ld+json">{
@@ -38,12 +38,12 @@
   "@type": "SoftwareApplication",
   "name": "Local Messages",
   "alternateName": "SMS Tooling",
-  "description": "Search iMessage and SMS on your Mac. Connect Codex, Claude Code or another compatible assistant through MCP. Try a meeting, email and visitor form demo.",
+  "description": "Search iMessage and SMS on your Mac. Use Ask inside Local Messages to summarize a chat, find plans or draft a reply. Connect other assistants through MCP.",
   "applicationCategory": "CommunicationApplication",
   "operatingSystem": "macOS 14 or later",
-  "softwareVersion": "0.10.1",
-  "downloadUrl": "https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.10.1/Local-Messages.zip",
-  "fileSize": "3.8 MB",
+  "softwareVersion": "0.12.0",
+  "downloadUrl": "https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.12.0-preview.58/Local-Messages.zip",
+  "fileSize": "6.2 MB",
   "url": "https://smstooling.com/",
   "screenshot": [
     "https://smstooling.com/screenshots/search-light.png",
@@ -75,7 +75,7 @@
 <main id="main" tabindex="-1">
 <section id="overview" class="local-show" aria-label="Connected tools demonstration" data-view="home">
  <div class="mailhero">
-  <a class="kicker ask-launch" href="#ask-local">Ask Local preview · Download for Mac ↓</a>
+  <a class="kicker ask-launch" href="#ask-local">Meet Ask in Local Messages ↓</a>
   <h1>Ask your messages. <em>On your Mac.</em></h1>
   <p class="invitation">With MCP, your agent can <span><button data-tool="calendar" aria-controls="visit-calendar">schedule a meeting</button>,</span> <span><button data-tool="reply" aria-controls="visit-reply">draft a reply</button>,</span> <span>and <button data-tool="form" aria-controls="visit-form">fill out a visitor form</button>.</span></p>
   <noscript><p>Search iMessage and SMS with a compatible MCP client. Enable JavaScript to try the interactive example.</p></noscript>
@@ -127,34 +127,35 @@
  </div>
  <div class="data"><p>This demo simulates an agent using Local Messages, Local Mail, a calendar and a form tool. Nothing is sent, scheduled or submitted outside the preview.</p></div>
  <section class="bodycopy ask-preview" id="ask-local" aria-labelledby="ask-title">
-  <div class="kicker">Local Messages Ask · Preview 0.12.0 · Build 56</div>
-  <h2 id="ask-title">Ask on your Mac or compare answers online.</h2>
-  <p class="sub">Start with <b>Local</b> for an offline answer. Choose <b>Online</b> for OpenAI or Claude, or <b>Both</b> to compare up to three answers beside your conversation. You review what leaves your Mac before each online request.</p>
-  <p class="notice">This separate preview is signed ad hoc. Apple has not notarized it. macOS may block the first launch.</p>
+  <div class="kicker">Built into Local Messages · Build 58</div>
+  <h2 id="ask-title">Ask about the conversation you’re reading.</h2>
+  <p class="sub">Click <b>Ask</b> in a conversation or press <b>Shift–Command–K</b>. Choose <b>Local</b> for an offline answer. Choose <b>Online</b> for OpenAI or Claude, or <b>Both</b> to compare up to three answers beside your conversation. You review what leaves your Mac before each online request.</p>
   <div class="actions">
-   <a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.12.0-ask.56/Local-Messages-Ask.zip">Download Ask Local ZIP ↓</a>
-   <a class="link" href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-ask.56">Release notes ↗</a>
+   <a class="cta" href="#download">Download Local Messages ↓</a>
+   <a class="link" href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-preview.58">Release notes ↗</a>
   </div>
-  <p class="ask-spec">6.0 MB ZIP · macOS 14+ · Apple silicon and Intel · Free for noncommercial use</p>
-  <p class="ask-spec">Local requires Ollama and a separate model download. Online requires your own API keys and may incur charges.</p>
-  <details class="ask-check"><summary>Verify Local-Messages-Ask.zip</summary><p>Compare the SHA-256 of your download with this value before opening the app.</p><p><code>086cc5ed075a29e0437f3502e433b4885fc2a455c9ef16bfa26a73f335d5c937</code></p></details>
+  <p class="ask-spec">Ask is optional. Local models require Ollama. Online providers require your own API keys and may charge for usage.</p>
   <figure>
-   <a href="/screenshots/ask-local.png?v=56" aria-label="Enlarge the Ask Local sample conversation">
+   <a href="/screenshots/ask-local.png?v=58" aria-label="Enlarge the Ask sample conversation">
     <picture>
-     <source media="(prefers-color-scheme: dark)" srcset="/screenshots/ask-local-dark.png?v=56">
-     <img src="/screenshots/ask-local.png?v=56" width="1150" height="720" loading="lazy" alt="Ask Local shows Friday at 10:30 AM, flags the missing meeting place and offers two sources.">
+     <source media="(prefers-color-scheme: dark)" srcset="/screenshots/ask-local-dark.png?v=58">
+     <img src="/screenshots/ask-local.png?v=58" width="1150" height="720" loading="lazy" alt="Ask shows Friday at 10:30 AM, flags the missing meeting place and offers two sources.">
     </picture>
    </a>
    <figcaption>Qwen3 found the revised time in the sample chat. Open the two sources to check the answer.</figcaption>
   </figure>
-  <p>Unzip <b>Local Messages Ask</b> and move it to Applications. If you’re updating, quit and replace the previous Ask preview. Your existing Qwen3 4B download still works. Start with fictional chats without granting access to your inbox.</p>
+  <p>On first launch, choose <b>Try Sample Chats</b> to explore Ask without access to your inbox. Ready for your own conversations? Choose <b>Connect My Messages</b> at the bottom left.</p>
   <div class="how">
    <div><span class="count">01 / LOCAL</span><h3>Keep questions on this Mac</h3><p>Install <a href="https://ollama.com/download/mac">Ollama for Mac</a> in Applications. Choose <b>Manage</b> in the Ask panel to download Qwen3 1.7B (1.4 GB), 4B (2.5 GB) or 8B (allow 5.3 GB). Start with 4B. Switch installed models in the menu without downloading them again.</p></div>
    <div><span class="count">02 / ONLINE</span><h3>Choose OpenAI, Claude or both</h3><p>Choose <b>Online → Set up</b> and enter a separate API key for each provider. You can use Online without Ollama. Pick a model for each provider, then check the excerpts you want to share. Closing Ask clears your keys.</p></div>
   </div>
+  <details><summary>What will I see when I first open Local Messages?</summary>
+   <p>Choose <b>Connect My Messages</b> to open conversations from Apple Messages on this Mac. If access is missing, the app guides you through Full Disk Access and checks again when you return. It remembers your choice, even after a restart. You can switch back using <b>Sample Chats</b> in the toolbar.</p>
+   <figure style="max-width:540px;margin-inline:auto"><picture><source media="(prefers-color-scheme: dark)" srcset="/screenshots/welcome-dark.png?v=58"><img src="/screenshots/welcome.png?v=58" width="540" height="475" loading="lazy" alt="The first window offers Try Sample Chats and Connect My Messages."></picture></figure>
+  </details>
   <details><summary>How do I compare answers side by side?</summary>
    <p>Choose <b>Both</b> for one local model and up to two online models. Ask a new question or select <b>Compare this question</b> on a recent local answer. Review the providers and texts, then approve once. Expand the panel to see the answers side by side. Narrow panels stack them.</p>
-   <figure><a href="/screenshots/ask-compare.png?v=56" aria-label="Enlarge the sample comparison"><img src="/screenshots/ask-compare.png?v=56" width="1060" height="570" loading="lazy" alt="Three labeled answers to a question about a fictional hike, each with a source."></a><figcaption>Interface test with one selected text. Qwen3 ran on the Mac. The two online replies are simulated.</figcaption></figure>
+   <figure><a href="/screenshots/ask-compare.png?v=58" aria-label="Enlarge the sample comparison"><img src="/screenshots/ask-compare.png?v=58" width="1060" height="570" loading="lazy" alt="Three labeled answers to a question about a fictional hike, each with a source."></a><figcaption>Interface test with one selected text. Qwen3 ran on the Mac. The two online replies are simulated.</figcaption></figure>
   </details>
   <details><summary>What leaves my Mac when I choose Online or Both?</summary>
    <p>Each listed provider receives your question and the checked excerpts, including times and sender labels such as “Person 1”. Names, codes and other private details can still appear in the text. Review them before sharing. Provider data policies and API charges apply.</p>
@@ -169,7 +170,7 @@
    <p>Choose <b>Test one conversation</b> in the sample sidebar. This local-only test requires Full Disk Access. Review up to 12 recent texts and choose <b>End test &amp; clear</b> when you’re done.</p>
    <p>Loading the list reads inbox names and participant phone numbers or email addresses. Choose one chat to preview recent texts locally. Nothing is selected by default. When you ask, the model receives your question, the checked excerpts, senders and timestamps. Follow-ups can include previous answers from the same test.</p>
    <p>The test can’t search other chats, send messages or open attachments. Ending it clears the test history and stops its model process. Clipboard copies and macOS permissions remain.</p>
-   <figure><a href="/screenshots/ask-local-trial.png?v=56" aria-label="Enlarge the sample follow-up"><img src="/screenshots/ask-local-trial.png?v=56" width="760" height="570" loading="lazy" alt="With two fictional texts approved, Ask Local answers a follow-up about the original time."></a><figcaption>Two selected texts. One follow-up about the original plan.</figcaption></figure>
+   <figure><a href="/screenshots/ask-local-trial.png?v=58" aria-label="Enlarge the sample follow-up"><img src="/screenshots/ask-local-trial.png?v=58" width="760" height="570" loading="lazy" alt="With two fictional texts approved, Ask answers a follow-up about the original time."></a><figcaption>Two selected texts. One follow-up about the original plan.</figcaption></figure>
   </details>
   <details><summary>Which models have been tested?</summary><p>On an M4 Pro Mac, all three Qwen3 sizes found and cited a pickup code in fictional texts. Qwen3 4B also found a revised meeting time, answered a follow-up about the original time, and drafted a reply using fictional texts. Check important details against the linked messages. We blocked external connections for the model process. There’s no cloud fallback. Other features, such as online link previews and syncing, can still use the internet.</p><p>OpenAI and Claude were tested with simulated responses, including errors and interrupted streams. Live paid API answers, real inboxes and Intel performance remain unverified. The calendar, email and form in the website demo are simulations. We also tested summaries and text extraction from fictional files.</p></details>
  </section>
@@ -196,9 +197,9 @@
   <div>
    <div class="kicker">Local Messages · macOS</div>
    <h2 class="product-title">MCP for <span>iMessage &amp; SMS</span></h2>
-   <p class="lead">Ask <b>Codex</b> or <b>Claude Code</b> who’s waiting on a reply. Prefer to run AI on your Mac? Explore our local model preview.</p>
-   <div class="actions"><a class="cta" href="#download">Download for Mac</a><a class="link" href="#ask-local">Try Ask Local →</a></div>
-   <div class="meta"><a href="#releases">Test build 0.10.1</a> · macOS 14+<br>Free for noncommercial use</div>
+   <p class="lead">Ask <b>Codex</b> or <b>Claude Code</b> who’s waiting on a reply. You can also use <b>Ask</b> right in a conversation.</p>
+   <div class="actions"><a class="cta" href="#download">Download for Mac</a><a class="link" href="#ask-local">Explore Ask →</a></div>
+   <div class="meta"><a href="#releases">Preview 0.12.0 · Build 58</a> · macOS 14+<br>Free for noncommercial use</div>
   </div>
   <div class="terminal" id="examples" aria-label="Illustrative MCP session using fictional messages">
    <div class="termbar"><i></i><i></i><i></i><span>Local Messages</span><small>MCP demo</small></div>
@@ -270,7 +271,7 @@
  <div class="step"><div><h3>Attachments and the optional ledger</h3><p>Kept files are separate copies on your Mac. Turning on the ledger creates a local index of messages. Removing an original attachment in Messages can leave a kept copy behind.</p></div></div>
  <div class="step"><div><h3>Links and media</h3><p>Online previews and embedded players can contact the sites in a conversation. You can turn off online previews in Settings.</p></div></div>
  <div class="step"><div><h3>MCP is optional</h3><p>MCP is off by default. While it’s on, local programs with the access token can read your history. Review your client’s data settings. Attachment contents require a second switch. The tools cannot send, edit, delete or mark messages read.</p></div></div>
- <div class="step"><div><h3>Ask Local preview</h3><p>Local is the default. Online and Both share the question, selected texts, times and sender labels with the providers you approve for that question. Review text for sensitive details. Close Ask to clear API keys.</p><a class="link" href="#ask-local">Review model choices →</a></div></div>
+ <div class="step"><div><h3>Ask in Local Messages</h3><p>Local is the default. Online and Both share the question, selected texts, times and sender labels with the providers you approve for that question. Review text for sensitive details. Close Ask to clear API keys.</p><a class="link" href="#ask-local">Review model choices →</a></div></div>
  <div class="step"><div><h3>Local models</h3><p>Running a model on this Mac is one part of an offline setup. Your client can still use web search, remote tools or cloud models. Check the entire connection before using sensitive content.</p><a class="link" href="#ask-local">Explore offline use →</a></div></div>
  <a class="link end" href="#setup">Review setup →</a>
 </section>
@@ -278,10 +279,10 @@
  <span class="badge">MCP setup · macOS</span>
  <h2>Connect your assistant.</h2><p class="sub">Use a Mac with macOS 14 or later. Confirm that your chats appear in Apple Messages, then choose your client.</p>
  <div class="choice" data-select aria-label="Setup instructions" role="group"></div>
- <a class="link guide" href="#offline">Using Ollama or LM Studio? See the local model preview →</a>
- <div class="step" id="install"><span>1</span><div><h3 id="first-launch">Check the download</h3><p>Get the ZIP from the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.10.1">official GitHub release</a> and compare its checksum. This test build has not been notarized by Apple. Unzip it and move Local Messages to Applications.</p><a class="link" href="#download">View release details →</a></div></div>
+ <a class="link guide" href="#offline">Using Ollama or LM Studio? See the MCP setup options →</a>
+ <div class="step" id="install"><span>1</span><div><h3 id="first-launch">Check the download</h3><p>Get the ZIP from the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-preview.58">official GitHub release</a> and compare its checksum. This test build has not been notarized by Apple. Unzip it and move Local Messages to Applications.</p><a class="link" href="#download">View release details →</a></div></div>
  <div class="step"><span>2</span><div><h3>Open the app you installed</h3><p>If macOS blocks the first launch, review the warning under System Settings → Privacy &amp; Security. Only choose Open Anyway if you trust the source and verified the file.</p></div></div>
- <div class="step"><span>3</span><div><h3>Connect your history</h3><p>Review Full Disk Access in Privacy &amp; Security. If you grant it, quit and reopen that same copy of Local Messages. Choose Connect to Messages.</p><a class="link" href="#privacy">Understand Full Disk Access →</a></div></div>
+ <div class="step"><span>3</span><div><h3>Connect your history</h3><p>Choose <b>Connect My Messages</b> on first launch or at the bottom left of Sample Chats. Follow the Full Disk Access guide if needed. Return to the app or reopen it if macOS asks. Your conversations load automatically once access is available.</p><a class="link" href="#privacy">Understand Full Disk Access →</a></div></div>
  <div class="step" id="claude"><span>4</span><div><h3>Start the MCP server</h3><p>Open Local Messages → Settings → Claude and enable <b>Let Claude read messages</b>. The name reflects the original integration. The server also accepts compatible MCP clients running on this Mac.</p><p>Keep attachment access off unless needed. Treat the setup command and token as private. Never paste either into an AI chat.</p></div></div>
  <div class="step"><span>5</span><div><h3 data-client-heading>Configure your client</h3><p data-client-guide>Use a local MCP client with Streamable HTTP and the app’s private bearer token. The setup command in the app is for Claude Code.</p><p><code>http://127.0.0.1:47625/mcp</code></p><p data-client-proof class="notice"></p></div></div>
  <div class="step"><span>6</span><div><h3>Check the connection</h3><p>Keep Local Messages open. Start a fresh session and check the tool list. Look for six standard tools. If you’re comfortable sharing message information with your provider, ask “Which conversations are unread?”</p><a class="link" href="#tools">Review the tools →</a></div></div>
@@ -291,8 +292,8 @@
 <section class="bodycopy" data-view="releases" id="releases">
  <span class="badge">Releases &amp; roadmap</span>
  <h2>What you can download today.</h2><p class="sub">See the <a href="https://github.com/clickconstruction/smstooling.github.io/releases">public releases on GitHub</a> for download history.</p>
- <div class="downloadline"><div><h3>Local Messages 0.10.1</h3><small>Includes the local MCP server · Public test build · macOS 14+</small></div><a class="cta" href="#download">Download details →</a></div>
- <div class="downloadline"><div><h3>Ask Local 0.12.0 preview</h3><small>Build 56 · Three Qwen3 sizes and optional OpenAI and Claude comparisons</small></div><a class="cta" href="#ask-local">Preview details →</a></div>
+ <div class="downloadline"><div><h3>Local Messages 0.12.0</h3><small>Preview · Build 58 · macOS 14+</small></div><a class="cta" href="#download">Download details →</a></div>
+ <div class="step"><div><h3>Ask is built in</h3><p>Open a conversation and choose Ask to find plans, summarize a thread or draft a reply. Choose Local, Online or Both in the same window.</p><a class="link" href="#ask-local">Explore Ask →</a></div></div>
  <div class="step"><div><h3>In testing · Reactions</h3><p>We’re testing right-click shortcuts for the six classic reactions and Apple’s emoji picker. These are development features. The public app can open the message in Apple Messages for you.</p></div></div>
  <div class="step"><div><h3>In testing · Updated conversations</h3><p>We’re refining avatar groups, message previews, receipt placement and timestamps in the sidebar.</p></div></div>
  <a class="link end" href="#help">Feedback and support →</a>
@@ -307,9 +308,9 @@
  <details><summary>Search and missing SMS messages</summary><p>Local Messages can search the history available on your Mac. For SMS, check whether the texts are visible in Apple Messages and whether your iPhone forwards them.</p></details>
  <details><summary>Attachments and storage</summary><p>Kept photos, files and videos occupy space on your Mac, independently of Apple’s copies. The optional message ledger also uses local disk space.</p></details>
  <details><summary>Client access and privacy</summary><p>The MCP server is local. A connected assistant can transmit what it reads to its model provider. The setup command includes a private token. Keep it out of screenshots and support requests.</p><a class="link" href="#privacy">See data sharing →</a></details>
- <details><summary>Can I compare OpenAI and Claude?</summary><p>In the Ask Local preview, choose Online and check both providers. Add your own API keys. Choose Both to include Qwen3 on this Mac. Review the excerpts before every online request. API charges may apply.</p><a class="link" href="#ask-local">See the comparison →</a></details>
- <details><summary>How do I use Ask Local offline?</summary><p>Install the separate Local Messages Ask preview and Ollama. Download Qwen3 while connected. Start with the sample chats or choose Test one conversation to review the personal texts you want to use.</p><a class="link" href="#ask-local">Download and setup →</a></details>
- <details><summary>Personal and commercial licensing</summary><p>0.10.1 uses the PolyForm Noncommercial License 1.0.0. Commercial use needs a separate license from Click Construction. See LICENSE.md inside the app for the terms.</p></details>
+ <details><summary>Can I compare OpenAI and Claude?</summary><p>In a conversation, open Ask, choose Online and check both providers. Add your own API keys. Choose Both to include Qwen3 on this Mac. Review the excerpts before every online request. API charges may apply.</p><a class="link" href="#ask-local">See the comparison →</a></details>
+ <details><summary>How do I use Ask offline?</summary><p>Install Ollama, open Ask in Local Messages and choose Local. Use Manage to download Qwen3 while connected. Start with the sample chats or choose Test one conversation to review the personal texts you want to use.</p><a class="link" href="#ask-local">Download and setup →</a></details>
+ <details><summary>Personal and commercial licensing</summary><p>Local Messages uses the PolyForm Noncommercial License 1.0.0. Commercial use needs a separate license from Click Construction. See LICENSE.md inside the app for the terms.</p></details>
  <details><summary>Report an issue or suggest a feature</summary><p>Include the app version, macOS version, what you tried and what you expected. Leave out private conversations, phone numbers and setup commands.</p><a class="link" href="https://github.com/clickconstruction/smstooling.github.io/issues/new">Open a public GitHub issue →</a></details>
  <details id="limits"><summary>What are the app’s limits?</summary><p>Keep Apple Messages signed in. It handles delivery. Local Messages can reply to existing conversations. To start a new one, send a reaction, edit or unsend a message, open Apple Messages. macOS changes can affect compatibility.</p></details>
  <p data-nomatch hidden>No matches. Try “storage” or “setup”.</p>
@@ -317,12 +318,13 @@
 </section>
 <section class="bodycopy" data-view="download" id="download">
  <span class="badge">Download for Mac</span>
- <h2>Local Messages 0.10.1</h2><p class="sub">Public test build for macOS 14 Sonoma or later. Runs on Apple silicon and Intel.</p>
- <div class="downloadline"><div><h3>Local-Messages.zip</h3><small>3.8 MB · GitHub Releases</small></div><a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.10.1/Local-Messages.zip">Download ZIP</a></div>
- <div class="downloadline"><div><h3>Ask Local preview</h3><small>Build 56 · Separate app · 6.0 MB ZIP · Not notarized</small></div><a class="cta" href="#ask-local">Get Ask Local →</a></div>
- <div class="step"><div><h3>Before you open Local Messages 0.10.1</h3><p>This test build is not notarized by Apple. The app needs Full Disk Access to read your Messages history.</p><a class="link" href="#setup">First launch guide →</a></div></div>
+ <h2>Local Messages 0.12.0</h2><p class="sub">Build 58 · Public preview for macOS 14 or later. Runs on Apple silicon and Intel. Ask is included in the app.</p>
+ <p class="notice">This preview is signed ad hoc. Apple has not notarized it. macOS may block the first launch.</p>
+ <div class="downloadline"><div><h3>Local-Messages.zip</h3><small>6.2 MB · GitHub Releases</small></div><a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.12.0-preview.58/Local-Messages.zip">Download ZIP ↓</a></div>
+ <div class="step"><div><h3>Install or update</h3><p>Quit any open copies. Unzip the download and move <b>Local Messages</b> to Applications. If your previous app’s name ended in “Ask”, move that older app to the Trash after checking the new one. Keep your downloaded models.</p><a class="link" href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-preview.58">Release notes ↗</a></div></div>
+ <div class="step"><div><h3>Choose how to start</h3><p>Choose <b>Try Sample Chats</b> for fictional conversations or <b>Connect My Messages</b> for your history on this Mac. You can connect later at the bottom left of Sample Chats. Press Shift–Command–K in a conversation to open Ask.</p><a class="link" href="#ask-local">See how Ask works →</a></div></div>
  <div class="step"><div><h3>Free for noncommercial use</h3><p>PolyForm Noncommercial License 1.0.0. For commercial use, you need a separate license from Click Construction.</p><a class="link" href="#help">Licensing and support →</a></div></div>
- <details><summary>Verify the ZIP with SHA-256</summary><p>Compare the file’s SHA-256 checksum with the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.10.1">GitHub release</a>.</p><p><code>9c1f256c2ed8718275ddffbf8fff017eb71db7f0e1255be6c55e89849d9be01a</code></p></details>
+ <details><summary>Verify the ZIP with SHA-256</summary><p>Compare the file’s SHA-256 checksum with the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-preview.58">GitHub release</a>.</p><p><code>80fa7eea6790779ddd1ebe7c19c5a1f1d10bd5dc3dccb7dcacd7898fdfa61be3</code></p></details>
 </section>
 </main>
 <footer class="base"><span>© Click Construction · SMS Tooling</span><a href="https://mailtooling.com/">Local Mail →</a><a href="#privacy">Privacy</a><a href="#help">Support &amp; licensing</a><a href="#releases">What’s new</a></footer>
