@@ -127,21 +127,21 @@
  </div>
  <div class="data"><p>This demo simulates an agent using Local Messages, Local Mail, a calendar and a form tool. Nothing is sent, scheduled or submitted outside the preview.</p></div>
  <section class="bodycopy ask-preview" id="ask-local" aria-labelledby="ask-title">
-  <div class="kicker">Local Messages Ask · Preview 0.12.0 · Build 54</div>
+  <div class="kicker">Local Messages Ask · Preview 0.12.0 · Build 55</div>
   <h2 id="ask-title">Ask a question beside your conversation.</h2>
-  <p class="sub">Ask a follow-up, open the texts behind an answer or draft a reply. Resize the panel or expand it for a longer conversation. Ask Local runs Qwen3 on your Mac and can’t send messages.</p>
+  <p class="sub">Watch answers appear as Qwen3 writes on your Mac. Summarize plans, check commitments or draft a reply. Open the sources to see what the model read. Ask Local can’t send messages.</p>
   <p class="notice">This separate preview is signed ad hoc. Apple has not notarized it. macOS may block the first launch.</p>
   <div class="actions">
-   <a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.12.0-ask.54/Local-Messages-Ask.zip">Download Ask Local ZIP ↓</a>
-   <a class="link" href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-ask.54">Release notes ↗</a>
+   <a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.12.0-ask.55/Local-Messages-Ask.zip">Download Ask Local ZIP ↓</a>
+   <a class="link" href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.12.0-ask.55">Release notes ↗</a>
   </div>
-  <p class="ask-spec">5.2 MB · macOS 14+ · Free for noncommercial use · Requires Ollama and a separate 2.5 GB model download</p>
-  <details class="ask-check"><summary>Verify Local-Messages-Ask.zip</summary><p>Compare the SHA-256 of your download with this value before opening the app.</p><p><code>5c295996b7aea163834c32d097a09edb2d9ee59e2cf6cc7ff1e547893ea8f542</code></p></details>
+  <p class="ask-spec">5.7 MB · macOS 14+ · Free for noncommercial use · Requires Ollama and a separate 2.5 GB model download</p>
+  <details class="ask-check"><summary>Verify Local-Messages-Ask.zip</summary><p>Compare the SHA-256 of your download with this value before opening the app.</p><p><code>0f9d5eb4fbf507acaa896d9d37aad7cb8555d024212dc45c1921f8cf4cac5d1a</code></p></details>
   <figure>
-   <a href="/screenshots/ask-local.png?v=54" aria-label="Enlarge the Ask Local sample conversation">
+   <a href="/screenshots/ask-local.png?v=55" aria-label="Enlarge the Ask Local sample conversation">
     <picture>
-     <source media="(prefers-color-scheme: dark)" srcset="/screenshots/ask-local-dark.png?v=54">
-     <img src="/screenshots/ask-local.png?v=54" width="1150" height="720" loading="lazy" alt="Ask Local shows Friday at 10:30 AM, flags the missing meeting place and offers two sources.">
+     <source media="(prefers-color-scheme: dark)" srcset="/screenshots/ask-local-dark.png?v=55">
+     <img src="/screenshots/ask-local.png?v=55" width="1150" height="720" loading="lazy" alt="Ask Local shows Friday at 10:30 AM, flags the missing meeting place and offers two sources.">
     </picture>
    </a>
    <figcaption>The time changed, but the meeting place is unclear. Try “Look in other chats once” in the sample to find the trailhead in Mira’s text.</figcaption>
@@ -150,12 +150,17 @@
    <div><span class="count">01 / SET UP</span><h3>Start with the sample chats</h3><p>Install <a href="https://ollama.com/download/mac">Ollama for Mac</a> in Applications. Unzip Local Messages Ask and move it to Applications. Updating? Quit and replace the earlier Ask Local preview. Your model and workspace preferences carry over. If macOS blocks it, <a href="#first-launch">review the first launch instructions</a>. For first-time setup, download Qwen3 4B Instruct in Local AI settings. The sample works without access to your inbox.</p></div>
    <div><span class="count">02 / ASK OFFLINE</span><h3>Choose what the model reads</h3><p>Try the fictional chats first. To test personal texts, choose <b>Test one conversation</b> in the sample sidebar. Preview up to 12 recent texts and check only the ones Qwen3 can read. This requires Full Disk Access. Choose <b>End test &amp; clear</b> when you’re done.</p></div>
   </div>
+  <details><summary>What’s new in build 55?</summary>
+   <p>Stop a response or type your next question while you wait. Streaming text is provisional. Check the final answer against its sources, especially when plans change.</p>
+   <p>Open <b>Tools</b> to filter by sender, topic or date, select up to 24 texts, or review an inbox question across chats once. Review extracted text from a local PDF, text file or image before asking about it. In the full app, insert a reply into your draft for manual review.</p>
+   <p>Saving a thread is optional. Saved questions and answers may contain sensitive information and stay as plain text in your Mac account until deleted. Check for updates manually in Local AI settings. That check connects to this website.</p>
+  </details>
   <details><summary>What can the one-conversation test read?</summary>
    <p>Loading the list reads inbox names and participant phone numbers or email addresses. Choose one chat to preview recent texts locally. Nothing is selected by default. When you ask, the model receives your question, the checked excerpts, senders and timestamps. Follow-ups can include previous answers from the same test.</p>
    <p>The test can’t search other chats, send messages or open attachments. Ending it clears the test history and stops its model process. Clipboard copies and macOS permissions remain.</p>
-   <figure><a href="/screenshots/ask-local-trial.png?v=54" aria-label="Enlarge the sample follow-up"><img src="/screenshots/ask-local-trial.png?v=54" width="760" height="570" loading="lazy" alt="With two fictional texts approved, Ask Local answers a follow-up about the original time."></a><figcaption>Two selected texts. One follow-up about the original plan.</figcaption></figure>
+   <figure><a href="/screenshots/ask-local-trial.png?v=55" aria-label="Enlarge the sample follow-up"><img src="/screenshots/ask-local-trial.png?v=55" width="760" height="570" loading="lazy" alt="With two fictional texts approved, Ask Local answers a follow-up about the original time."></a><figcaption>Two selected texts. One follow-up about the original plan.</figcaption></figure>
   </details>
-  <details><summary>What did we test offline?</summary><p>On an M4 Pro Mac, the model found a revised meeting time, answered a follow-up about the original time, found a pickup code and drafted a reply using fictional texts. Check important details against the linked messages. We blocked external connections for the model process. There’s no cloud fallback. Other features, such as online link previews and syncing, can still use the internet.</p><p>We haven’t tested real inboxes or Intel performance for this preview. The calendar, email and form in the website demo are simulations. Ask Local works with saved message text.</p></details>
+  <details><summary>What did we test offline?</summary><p>On an M4 Pro Mac, the model found a revised meeting time, answered a follow-up about the original time, found a pickup code and drafted a reply using fictional texts. Check important details against the linked messages. We blocked external connections for the model process. There’s no cloud fallback. Other features, such as online link previews and syncing, can still use the internet.</p><p>We haven’t tested real inboxes or Intel performance for this preview. The calendar, email and form in the website demo are simulations. We also tested summaries and text extraction from fictional files.</p></details>
  </section>
  <section class="bodycopy" id="offline">
   <h2>Using another local client?</h2>
@@ -275,7 +280,7 @@
  <span class="badge">Releases &amp; roadmap</span>
  <h2>What you can download today.</h2><p class="sub">See the <a href="https://github.com/clickconstruction/smstooling.github.io/releases">public releases on GitHub</a> for download history.</p>
  <div class="downloadline"><div><h3>Local Messages 0.10.1</h3><small>Includes the local MCP server · Public test build · macOS 14+</small></div><a class="cta" href="#download">Download details →</a></div>
- <div class="downloadline"><div><h3>Ask Local 0.12.0 preview</h3><small>Build 54 · More room for names and message previews in the sidebar</small></div><a class="cta" href="#ask-local">Preview details →</a></div>
+ <div class="downloadline"><div><h3>Ask Local 0.12.0 preview</h3><small>Build 55 · Streaming answers, summaries and selected texts</small></div><a class="cta" href="#ask-local">Preview details →</a></div>
  <div class="step"><div><h3>In testing · Reactions</h3><p>We’re testing right-click shortcuts for the six classic reactions and Apple’s emoji picker. These are development features. The public app can open the message in Apple Messages for you.</p></div></div>
  <div class="step"><div><h3>In testing · Updated conversations</h3><p>We’re refining avatar groups, message previews, receipt placement and timestamps in the sidebar.</p></div></div>
  <a class="link end" href="#help">Feedback and support →</a>
@@ -301,7 +306,7 @@
  <span class="badge">Download for Mac</span>
  <h2>Local Messages 0.10.1</h2><p class="sub">Public test build for macOS 14 Sonoma or later. Runs on Apple silicon and Intel.</p>
  <div class="downloadline"><div><h3>Local-Messages.zip</h3><small>3.8 MB · GitHub Releases</small></div><a class="cta" href="https://github.com/clickconstruction/smstooling.github.io/releases/download/v0.10.1/Local-Messages.zip">Download ZIP</a></div>
- <div class="downloadline"><div><h3>Ask Local preview</h3><small>Separate app · 5.2 MB ZIP + 2.5 GB model · Not notarized</small></div><a class="cta" href="#ask-local">Get Ask Local →</a></div>
+ <div class="downloadline"><div><h3>Ask Local preview</h3><small>Separate app · 5.7 MB ZIP + 2.5 GB model · Not notarized</small></div><a class="cta" href="#ask-local">Get Ask Local →</a></div>
  <div class="step"><div><h3>Before you open Local Messages 0.10.1</h3><p>This test build is not notarized by Apple. The app needs Full Disk Access to read your Messages history.</p><a class="link" href="#setup">First launch guide →</a></div></div>
  <div class="step"><div><h3>Free for noncommercial use</h3><p>PolyForm Noncommercial License 1.0.0. For commercial use, you need a separate license from Click Construction.</p><a class="link" href="#help">Licensing and support →</a></div></div>
  <details><summary>Verify the ZIP with SHA-256</summary><p>Compare the file’s SHA-256 checksum with the <a href="https://github.com/clickconstruction/smstooling.github.io/releases/tag/v0.10.1">GitHub release</a>.</p><p><code>9c1f256c2ed8718275ddffbf8fff017eb71db7f0e1255be6c55e89849d9be01a</code></p></details>
