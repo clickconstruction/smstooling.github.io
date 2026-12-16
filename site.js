@@ -18,8 +18,8 @@ const samples=[
 ]
 let n=0
 const clients=[
- ['Codex CLI','9 tools tested','Codex CLI called all nine tools with fictional data. The test used the 0.10.1 server source, with attachments enabled separately.','Register a Streamable HTTP server in Codex using the address below. Use the bearer-token environment variable option for the app’s private token. The Copy Setup Command button is specific to Claude Code.'],
- ['Claude Code','Connection tested','Claude Code connected and listed tools on the test server. We did not run a model prompt or test every tool through Claude.','Choose Copy Setup Command in Settings → Claude. Run the copied command once in Terminal on this Mac.'],
+ ['Codex','6 tools verified','Codex listed the six standard tools with attachments off. This check read no conversations.','In Settings → MCP, select Codex. Choose Copy setup prompt and paste it into Codex on this Mac. It checks for an existing connection before registering the app. No server URL or API key is needed here.'],
+ ['Claude Code','Setup tested','We tested registration and conflict detection with an isolated Claude Code profile. We did not send a model prompt to Claude.','In Settings → MCP, select Claude Code. Choose Copy setup prompt and paste it into Claude Code on this Mac. The prompt checks the command-line tool and the app’s registration. No server URL or API key is needed here.'],
  ['VS Code','Docs only','VS Code documents HTTP MCP servers with authorization headers. A Local Messages connection still needs testing in VS Code.','Use a local VS Code session and an HTTP entry in the user MCP configuration. Use a protected input for the bearer header. This is a proposed setup.'],
  ['Gemini CLI','Docs only','Gemini CLI documents Streamable HTTP and custom headers. A Local Messages connection still needs testing in Gemini CLI.','Use the httpUrl option in Gemini CLI’s MCP settings and configure a private Authorization header. This is a proposed setup.'],
  ['Zed','Docs only','Zed documents MCP URLs and bearer headers. A Local Messages connection still needs testing in Zed.','In Zed’s MCP server settings, use the server URL below and a private Authorization header. This is a proposed setup.']
@@ -39,6 +39,8 @@ function choose(i){
  el('[data-why]').textContent=why
  el('[data-client-heading]').textContent='Configure '+name
  el('[data-client-guide]').textContent=guide
+ el('[data-prompt-guide]').hidden=i>=2
+ el('[data-http-address]').hidden=i<2
  el('[data-client-proof]').textContent=why
  el('.clients .link').textContent=name+' setup →'
 }
@@ -102,7 +104,7 @@ function offline(mode,provider){
  el('[data-model-title]').textContent=studio?'Load a model in LM Studio':'Run the model in Ollama'
  el('[data-model-copy]').textContent=studio?'Choose a downloaded model with tool support. Keep the chat local and turn off any plugins that use the internet.':'Choose an installed model that supports tools. Disable Ollama’s cloud features and web search. In Codex CLI, select Ollama with --oss --local-provider ollama.'
  el('[data-host-title]').textContent=studio?'Connect LM Studio to Messages':'Connect Codex to Messages'
- el('[data-host-copy]').textContent=(studio?'In LM Studio, add Local Messages to the MCP configuration.':'In Codex, add Local Messages as an HTTP MCP server.')+' Use the app’s local address and private token. Allow only the search tools you need. Leave attachments off.'
+ el('[data-host-copy]').textContent=studio?'In LM Studio, add the local MCP address and private token to your client configuration. Leave attachments off.':'In Local Messages → Settings → MCP, choose Codex. Use Terminal → Copy setup command and run it on this Mac. Leave attachments off.'
 }
 all('[data-cache]').forEach(b=>b.onclick=()=>{offline(b.dataset.cache,route);step(stage)})
 all('[data-route]').forEach(b=>b.onclick=()=>{offline(cache,b.dataset.route)})
